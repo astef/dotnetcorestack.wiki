@@ -6,6 +6,7 @@ https://docs.docker.com/compose/compose-file/
   - "docker-composable" parts for containers
   - Autofac modules for any code extensions
   - xUnit tests for unit-tests
+  - CLI commands
   - ASP.NET Core for middleware
     - ASP.NET Core MVC for MVC extensions
 
