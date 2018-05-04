@@ -1,11 +1,13 @@
-https://www.ubuntu.com/core
-
-- Web
-  - nginx with LetsEncrypt certificates
-
-- Backend
-  - Postgresql cluster
-
-- Development suite
-  - Testing
-  - Performance optimization tools
+- Distro (https://www.ubuntu.com/core)
+  - docker
+  - security
+- Containers
+  - Container management
+    - Portainer
+  - Web
+    - nginx with LetsEncrypt certificates
+  - Backend
+    - Postgresql cluster
+  - Development suite
+    - Testing
+    - Performance optimization tools
