@@ -4,25 +4,23 @@ https://docs.docker.com/compose/compose-file/
 - Framework
   - Module metadata
   - ASP.NET Core
-  - xUnit
-    - data driven tests
   - Autofac composition root
 
 - Modules
-  - Container modules
-    - Management
-      - Portainer
-      - cron
-      - volume backup ( https://github.com/blacklabelops/volumerize )
-      - logs
-      - secrets vault
-    - Web
-      - nginx with LetsEncrypt certificates
-    - Backend
-      - Postgresql cluster
-    - Development suite
-      - Testing
-      - Performance optimization tools
-  - PostgreSQL
-  - NLog
+  - Container management module
+    - Portainer
+    - secrets vault
+  - Scheduler module
+    - cron container
+  - Data backup module
+    - volume backup ( https://github.com/blacklabelops/volumerize )
+  - Https module
+    - nginx with LetsEncrypt certificates
+  - Database module
+    - PostgreSql cluster
+  - Testing module
+    - xUnit
+  - Logging module
+    - NLog
+    - container logs integration
   - Identity Server
