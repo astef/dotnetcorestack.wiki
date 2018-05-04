@@ -1,10 +1,12 @@
 https://docs.microsoft.com/en-us/dotnet/core/tools/custom-templates
 https://docs.docker.com/compose/compose-file/
 
-- Framework
-  - Module metadata
-  - ASP.NET Core
-  - Autofac composition root
+- Extension points
+  - Module constants for any extensions
+  - "docker-composable" parts for containers
+  - Autofac modules for any code extensions
+  - ASP.NET Core for middleware
+    - ASP.NET Core MVC for MVC extensions
 
 - Modules
   - Container management module
