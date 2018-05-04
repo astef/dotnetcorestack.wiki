@@ -6,6 +6,7 @@
     - Portainer
     - cron
     - volume backup
+    - logs
   - Web
     - nginx with LetsEncrypt certificates
   - Backend
