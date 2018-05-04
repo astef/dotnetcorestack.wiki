@@ -1,6 +1,14 @@
 https://docs.microsoft.com/en-us/dotnet/core/tools/custom-templates
 https://docs.docker.com/compose/compose-file/
 
+- Framework
+  - Module metadata
+  - ASP.NET Core
+  - xUnit
+    - data driven tests
+  - Autofac composition root
+
+- Modules
 - Container modules
   - Management
     - Portainer
@@ -15,15 +23,6 @@ https://docs.docker.com/compose/compose-file/
   - Development suite
     - Testing
     - Performance optimization tools
-
-- Framework
-  - Module metadata
-  - ASP.NET Core
-  - xUnit
-    - data driven tests
-  - Autofac composition root
-
-- Modules
   - PostgreSQL
   - NLog
   - Identity Server
