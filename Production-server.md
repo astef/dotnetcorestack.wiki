@@ -1,7 +1,7 @@
-- Distro (https://www.ubuntu.com/core)
+- Base (https://www.ubuntu.com/core)
   - docker
   - security
-- Containers
+- Modules
   - Management
     - Portainer
     - cron
