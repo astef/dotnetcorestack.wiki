@@ -17,7 +17,7 @@ https://docs.docker.com/compose/compose-file/
     - Performance optimization tools
 
 - Framework
-  - Environment (see [Production server](https://github.com/astef/dotnetcorestack/wiki/Production-server))
+  - Module metadata
   - ASP.NET Core
   - xUnit
     - data driven tests
