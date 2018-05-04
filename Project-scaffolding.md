@@ -1,6 +1,6 @@
 https://docs.microsoft.com/en-us/dotnet/core/tools/custom-templates
 
-- Template
+- Framework
   - Environment (see [Production server](https://github.com/astef/dotnetcorestack/wiki/Production-server))
   - ASP.NET Core
   - xUnit
