@@ -5,8 +5,9 @@
   - Management
     - Portainer
     - cron
-    - volume backup
+    - volume backup ( https://github.com/blacklabelops/volumerize )
     - logs
+    - secrets vault
   - Web
     - nginx with LetsEncrypt certificates
   - Backend
