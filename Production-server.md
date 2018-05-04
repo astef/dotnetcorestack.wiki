@@ -2,8 +2,10 @@
   - docker
   - security
 - Containers
-  - Container management
+  - Management
     - Portainer
+    - cron
+    - volume backup
   - Web
     - nginx with LetsEncrypt certificates
   - Backend
